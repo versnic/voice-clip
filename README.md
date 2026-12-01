@@ -1,6 +1,15 @@
 # voice-clip
 
-Record a voice note, play it back, and copy it to the clipboard as a file. Paste it anywhere with `Ctrl+V`, as if you had copied it in Explorer. Windows only, no install.
+A tiny voice recorder for Windows: record a voice message, listen to it, and copy it to the clipboard as an audio file. Paste it with `Ctrl+V` into any chat, email, document or folder, as if you had copied the file in Explorer. No install, no account, nothing leaves your PC.
+
+Handy for sending voice notes from a desktop app or web chat that has no record button, or for quick audio memos.
+
+## Download
+
+1. Download `voice-clip.zip` from the [latest release](https://github.com/versnic/voice-clip/releases/latest).
+2. Right-click the zip, choose **Properties**, tick **Unblock** and click **OK**. This stops Windows asking for confirmation each time you start it.
+3. Unzip it anywhere, for example in your Documents.
+4. Double-click `Voice Clip.cmd`. For a desktop shortcut, right-click it and choose **Show more options** > **Send to** > **Desktop (create shortcut)**.
 
 ## Use
 
@@ -15,7 +24,7 @@ Recordings live in `%TEMP%\voice-clip` and are cleared the next time the app sta
 
 ## Formats
 
-`m4a`, `mp3`, `wav`, `flac` and `wma` work out of the box, using the encoder built into Windows. If [ffmpeg](https://ffmpeg.org) is installed (for example `winget install Gyan.FFmpeg`), `ogg`, `opus`, `webm`, `aac` and `mp4` appear too. `mp4` is a black vertical video with the recording as its sound, which is handy for apps that only accept video.
+`m4a`, `mp3`, `wav`, `flac` and `wma` work out of the box, using the encoder built into Windows. If [ffmpeg](https://ffmpeg.org) is installed (for example `winget install Gyan.FFmpeg`), `ogg`, `opus`, `webm`, `aac` and `mp4` appear too. Every format is sound only, `mp4` included.
 
 ## Requirements
 

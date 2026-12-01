@@ -40,9 +40,8 @@ $ffmpegArgs = @{
     'opus' = '-c:a', 'libopus', '-b:a', '48k'
     'webm' = '-c:a', 'libopus', '-b:a', '48k'
     'aac'  = '-c:a', 'aac', '-b:a', '128k'
-    # A real video: black vertical picture with the recording as sound.
-    'mp4'  = '-f', 'lavfi', '-i', 'color=c=black:s=720x1280:r=30', '-shortest', '-c:v', 'libx264', '-tune', 'stillimage',
-             '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart'
+    # Sound only: an mp4 with a single aac audio track, no picture.
+    'mp4'  = '-vn', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart'
 }
 $ffmpeg = (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source
 if (-not $ffmpeg) {
