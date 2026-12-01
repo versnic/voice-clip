@@ -1,6 +1,15 @@
 # voice-clip
 
-Record a voice note, play it back, and copy it to the clipboard as a file. Paste it anywhere with `Ctrl+V`, as if you had copied it in Explorer. Windows only, no install.
+A tiny voice recorder for Windows: record a voice message, listen to it, and copy it to the clipboard as an audio file. Paste it with `Ctrl+V` into any chat, email, document or folder, as if you had copied the file in Explorer. No install, no account, nothing leaves your PC.
+
+Handy for sending voice notes from a desktop app or web chat that has no record button, or for quick audio memos.
+
+## Download
+
+1. Download `voice-clip.zip` from the [latest release](https://github.com/versnic/voice-clip/releases/latest).
+2. Right-click the zip, choose **Properties**, tick **Unblock** and click **OK**. This stops Windows asking for confirmation each time you start it.
+3. Unzip it anywhere, for example in your Documents.
+4. Double-click `Voice Clip.cmd`. For a desktop shortcut, right-click it and choose **Show more options** > **Send to** > **Desktop (create shortcut)**.
 
 ## Use
 
