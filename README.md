@@ -24,7 +24,7 @@ Recordings live in `%TEMP%\voice-clip` and are cleared the next time the app sta
 
 ## Formats
 
-`m4a`, `mp3`, `wav`, `flac` and `wma` work out of the box, using the encoder built into Windows. If [ffmpeg](https://ffmpeg.org) is installed (for example `winget install Gyan.FFmpeg`), `ogg`, `opus`, `webm`, `aac` and `mp4` appear too. `mp4` is a black vertical video with the recording as its sound, which is handy for apps that only accept video.
+`m4a`, `mp3`, `wav`, `flac` and `wma` work out of the box, using the encoder built into Windows. If [ffmpeg](https://ffmpeg.org) is installed (for example `winget install Gyan.FFmpeg`), `ogg`, `opus`, `webm`, `aac` and `mp4` appear too. Every format is sound only, `mp4` included.
 
 ## Requirements
 
