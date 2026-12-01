@@ -7,9 +7,10 @@ Handy for sending voice notes from a desktop app or web chat that has no record 
 ## Download
 
 1. Download `voice-clip.zip` from the [latest release](https://github.com/versnic/voice-clip/releases/latest).
-2. Right-click the zip, choose **Properties**, tick **Unblock** and click **OK**. This stops Windows asking for confirmation each time you start it.
-3. Unzip it anywhere, for example in your Documents.
-4. Double-click `Voice Clip.cmd`. For a desktop shortcut, right-click it and choose **Show more options** > **Send to** > **Desktop (create shortcut)**.
+2. Unzip it anywhere, for example in your Documents.
+3. Double-click `Voice Clip.cmd`. For a desktop shortcut, right-click it and choose **Show more options** > **Send to** > **Desktop (create shortcut)**.
+
+If Windows shows a security warning because the file came from the internet, click **Run** (or **More info** > **Run anyway**). To avoid the warning, right-click the zip before unzipping it, choose **Properties**, tick **Unblock** and click **OK**.
 
 ## Use
 
